@@ -57,6 +57,11 @@ ui-esteban/
             └── use-media-query.ts
 ```
 
+En la raíz también hay dos archivos que no son parte del registry:
+`PLANTILLA-README.md` es la plantilla que se copia para documentar cada
+componente nuevo, y `LICENSE-MAGICUI` es la licencia MIT de los componentes
+que vienen de Magic UI.
+
 El `registry.json` raíz usa `include` para componerse de los sub-registries.
 Así cada categoría se administra sola y el archivo raíz nunca crece.
 
